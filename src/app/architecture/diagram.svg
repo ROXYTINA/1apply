@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="arch-title arch-desc" class="arch">
+<title id="arch-title">One Apply data flow through a CamDX-style exchange</title>
+<desc id="arch-desc">The student gives consent and applies. The scholarship portal requests each record through the mock CamDX gateway, which checks consent, forwards to the MoEYS, MoI and IDPoor mock providers, verifies each provider's signature and canonical schema, and logs metadata only. The real Ministry of Planning 2023 village list supplies official village codes. CamDigiKey, real CamDX servers, verify.gov.kh and notifications are planned.</desc>
+<!-- Source of truth for the /architecture page. Colours match src/ui/tokens.ts. -->
+<style>
+.arch text { font-family: var(--font-sans, Lexend, "Noto Sans Khmer", system-ui, sans-serif); fill: #000000; }
+.arch .h { font-size: 22px; font-weight: 700; }
+.arch .he { font-size: 16px; fill: #4A463F; }
+.arch .lk { font-size: 16px; font-weight: 600; }
+.arch .le { font-size: 13px; fill: #4A463F; }
+.arch .k { font-size: 16px; font-weight: 600; }
+.arch .t { font-size: 18px; font-weight: 700; }
+.arch .b { font-size: 15px; font-weight: 700; }
+.arch .sb { font-size: 13px; font-weight: 600; fill: #4A463F; }
+.arch .s { font-size: 13px; fill: #4A463F; }
+.arch .si { font-size: 13px; font-weight: 700; fill: #5B3BB5; }
+.arch .fl { font-size: 13px; font-weight: 600; }
+.arch .n { font-size: 12px; font-weight: 700; fill: #FFFFFF; text-anchor: middle; }
+</style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#000000"/></marker>
+<marker id="arrowSim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#5B3BB5"/></marker>
+</defs>
+<rect width="1200" height="800" fill="#FFF8EC"/>
+<text x="40" y="46" class="h">លំហូរទិន្នន័យ One Apply តាមរយៈ CamDX</text>
+<text x="40" y="72" class="he">How One Apply moves data through a CamDX-style exchange</text>
+<rect x="40" y="94" width="22" height="22" rx="4" fill="#FFF8EC" stroke="#000000" stroke-width="1.5"/>
+<text x="72" y="104" class="lk">កម្មវិធីគំរូ</text>
+<text x="72" y="121" class="le">Prototype app (built)</text>
+<rect x="325" y="94" width="22" height="22" rx="4" fill="#EAF1FD" stroke="#1F6FEB" stroke-width="1.5"/>
+<text x="357" y="104" class="lk">ទិន្នន័យសាធារណៈពិត</text>
+<text x="357" y="121" class="le">Real public data</text>
+<rect x="610" y="94" width="22" height="22" rx="4" fill="#F1EDFB" stroke="#5B3BB5" stroke-width="1.5"/>
+<text x="642" y="104" class="lk">ក្លែងធ្វើ</text>
+<text x="642" y="121" class="le">Simulated</text>
+<rect x="895" y="94" width="22" height="22" rx="4" fill="#FFF8EC" stroke="#66625A" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="927" y="104" class="lk">គម្រោង</text>
+<text x="927" y="121" class="le">Planned, not built</text>
+<line x1="40" y1="136" x2="1160" y2="136" stroke="#000000"/>
+<g class="node node-app">
+<rect x="40" y="160" width="280" height="150" rx="8" fill="#FFF8EC" stroke="#000000" stroke-width="1.5"/>
+<rect x="40" y="160" width="6" height="150" rx="2" fill="#000000"/>
+<text x="60" y="188" class="k">កម្មវិធីសិស្ស</text>
+<text x="60" y="212" class="t">Student app</text>
+<text x="60" y="236" class="sb">/apply, on a phone</text>
+<text x="60" y="256" class="s">ID no., exam no., home village</text>
+<text x="60" y="276" class="s">Allow, deny or revoke consent</text>
+</g>
+<g class="node node-app">
+<rect x="40" y="370" width="280" height="170" rx="8" fill="#FFF8EC" stroke="#000000" stroke-width="1.5"/>
+<rect x="40" y="370" width="6" height="170" rx="2" fill="#000000"/>
+<text x="60" y="398" class="k">វិបផតថលអាហារូបករណ៍</text>
+<text x="60" y="422" class="t">Scholarship portal</text>
+<text x="60" y="446" class="sb">/provider and /api/scholarship</text>
+<text x="60" y="466" class="s">CamDX client SCHOLARSHIP-FUND</text>
+<text x="60" y="486" class="s">Explainable eligibility score:</text>
+<text x="60" y="506" class="s">grade, IDPoor, home province</text>
+</g>
+<g class="node node-sim">
+<rect x="420" y="160" width="370" height="450" rx="8" fill="#F1EDFB" stroke="#5B3BB5" stroke-width="1.5"/>
+<rect x="420" y="160" width="6" height="450" rx="2" fill="#5B3BB5"/>
+<text x="440" y="188" class="k">ច្រកផ្លាស់ប្តូរទិន្នន័យ CamDX (គំរូ)</text>
+<text x="440" y="212" class="t">CamDX gateway (mock)</text>
+<text x="440" y="236" class="sb">/api/camdx/r1/CAMDX-DEMO/GOV/…</text>
+<text x="440" y="256" class="s">Demo identifiers, not real CamDX ones</text>
+</g>
+<text x="444" y="295" class="si">a</text>
+<text x="462" y="295" class="s">Valid consent? Otherwise 403</text>
+<text x="444" y="325" class="si">b</text>
+<text x="462" y="325" class="s">Forward to provider. Down: 503</text>
+<text x="444" y="355" class="si">c</text>
+<text x="462" y="355" class="s">Signature valid? Otherwise 502</text>
+<text x="444" y="385" class="si">d</text>
+<text x="462" y="385" class="s">Canonical schema valid? Otherwise 502</text>
+<text x="444" y="415" class="si">e</text>
+<text x="462" y="415" class="s">Log metadata only, never the body</text>
+<g class="node node-sim">
+<rect x="440" y="450" width="160" height="140" rx="8" fill="#F1EDFB" stroke="#5B3BB5" stroke-width="1.5"/>
+<rect x="440" y="450" width="6" height="140" rx="2" fill="#5B3BB5"/>
+<text x="460" y="478" class="k">បញ្ជីការយល់ព្រម</text>
+<text x="460" y="502" class="b">Consent registry</text>
+<text x="460" y="522" class="s">student, client,</text>
+<text x="460" y="542" class="s">services, 30 days</text>
+<text x="460" y="562" class="s">grant or revoke</text>
+</g>
+<g class="node node-sim">
+<rect x="612" y="450" width="160" height="140" rx="8" fill="#F1EDFB" stroke="#5B3BB5" stroke-width="1.5"/>
+<rect x="612" y="450" width="6" height="140" rx="2" fill="#5B3BB5"/>
+<text x="632" y="478" class="k">កំណត់ហេតុ</text>
+<text x="632" y="502" class="b">Metadata log</text>
+<text x="632" y="522" class="s">time, client, service,</text>
+<text x="632" y="542" class="s">status, ms</text>
+<text x="632" y="562" class="sb">No personal data</text>
+</g>
+<g class="node node-sim">
+<rect x="890" y="160" width="270" height="108" rx="8" fill="#F1EDFB" stroke="#5B3BB5" stroke-width="1.5"/>
+<rect x="890" y="160" width="6" height="108" rx="2" fill="#5B3BB5"/>
+<text x="910" y="188" class="k">ក្រសួងអប់រំ យុវជន និងកីឡា</text>
+<text x="910" y="212" class="b">MoEYS: BacII results</text>
+<text x="910" y="232" class="s">Adapter: dob DD/MM/YYYY → ISO date</text>
+<text x="910" y="252" class="s">Own HMAC key, fictional data</text>
+</g>
+<g class="node node-sim">
+<rect x="890" y="280" width="270" height="108" rx="8" fill="#F1EDFB" stroke="#5B3BB5" stroke-width="1.5"/>
+<rect x="890" y="280" width="6" height="108" rx="2" fill="#5B3BB5"/>
+<text x="910" y="308" class="k">ក្រសួងមហាផ្ទៃ</text>
+<text x="910" y="332" class="b">MoI: identity</text>
+<text x="910" y="352" class="s">Adapter: id_no → nationalId</text>
+<text x="910" y="372" class="s">Own HMAC key, fictional data</text>
+</g>
+<g class="node node-sim">
+<rect x="890" y="400" width="270" height="108" rx="8" fill="#F1EDFB" stroke="#5B3BB5" stroke-width="1.5"/>
+<rect x="890" y="400" width="6" height="108" rx="2" fill="#5B3BB5"/>
+<text x="910" y="428" class="k">ក្រសួងផែនការ</text>
+<text x="910" y="452" class="b">MoP: IDPoor status</text>
+<text x="910" y="472" class="s">Adapter: poor_level 0/1/2 → LEVEL_n</text>
+<text x="910" y="492" class="s">Own HMAC key, fictional data</text>
+</g>
+<g class="node node-plan">
+<rect x="890" y="528" width="270" height="82" rx="8" fill="#FFF8EC" stroke="#66625A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="910" y="556" class="b">Organizer data (when released)</text>
+<text x="910" y="576" class="s">DATA_SOURCE=organizer: only</text>
+<text x="910" y="596" class="s">the adapters change</text>
+</g>
+<path d="M320 235 L418 235" fill="none" stroke="#000000" stroke-width="1.75" marker-end="url(#arrow)"/>
+<circle cx="369" cy="218" r="11" fill="#000000"/>
+<text x="369" y="222.5" class="n">1</text>
+<text x="334" y="258" class="fl">consent</text>
+<path d="M180 310 L180 368" fill="none" stroke="#000000" stroke-width="1.75" marker-end="url(#arrow)"/>
+<circle cx="205" cy="339" r="11" fill="#000000"/>
+<text x="205" y="343.5" class="n">2</text>
+<text x="222" y="344" class="fl">apply</text>
+<path d="M320 430 L418 430" fill="none" stroke="#000000" stroke-width="1.75" marker-end="url(#arrow)"/>
+<circle cx="369" cy="413" r="11" fill="#000000"/>
+<text x="369" y="417.5" class="n">3</text>
+<text x="328" y="452" class="fl">request</text>
+<path d="M420 500 L322 500" fill="none" stroke="#000000" stroke-width="1.75" marker-end="url(#arrow)"/>
+<circle cx="369" cy="483" r="11" fill="#000000"/>
+<text x="369" y="487.5" class="n">6</text>
+<text x="328" y="522" class="fl">verified data</text>
+<path d="M790 204 L888 204" fill="none" stroke="#000000" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M890 224 L792 224" fill="none" stroke="#5B3BB5" stroke-width="1.75" marker-end="url(#arrowSim)"/>
+<path d="M790 324 L888 324" fill="none" stroke="#000000" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M890 344 L792 344" fill="none" stroke="#5B3BB5" stroke-width="1.75" marker-end="url(#arrowSim)"/>
+<path d="M790 444 L888 444" fill="none" stroke="#000000" stroke-width="1.75" marker-end="url(#arrow)"/>
+<path d="M890 464 L792 464" fill="none" stroke="#5B3BB5" stroke-width="1.75" marker-end="url(#arrowSim)"/>
+<circle cx="839" cy="196" r="11" fill="#000000"/>
+<text x="839" y="200.5" class="n">4</text>
+<circle cx="839" cy="252" r="11" fill="#000000"/>
+<text x="839" y="256.5" class="n">5</text>
+<text x="800" y="154" class="fl">forward</text>
+<text x="800" y="284" class="fl">signed JSON</text>
+<g class="node node-real">
+<rect x="40" y="660" width="500" height="120" rx="8" fill="#EAF1FD" stroke="#1F6FEB" stroke-width="1.5"/>
+<rect x="40" y="660" width="6" height="120" rx="2" fill="#1F6FEB"/>
+<text x="60" y="688" class="k">បញ្ជីភូមិ និងឃុំ ឆ្នាំ២០២៣</text>
+<text x="60" y="712" class="t">Location base registry</text>
+<text x="60" y="736" class="s">Ministry of Planning 2023 list, data.mef.gov.kh</text>
+<text x="60" y="756" class="s">Stored as the official village code</text>
+</g>
+<path d="M180 540 L180 658" fill="none" stroke="#000000" stroke-width="1.75" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="192" y="605" class="fl">priority province</text>
+<path d="M40 280 L24 280 L24 720 L38 720" fill="none" stroke="#000000" stroke-width="1.75" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+<text x="34" y="610" class="fl">village code</text>
+<text x="570" y="652" class="lk">គម្រោងបន្ទាប់</text>
+<text x="686" y="652" class="le">Planned adoption path</text>
+<g class="node node-plan">
+<rect x="570" y="668" width="140" height="112" rx="8" fill="#FFF8EC" stroke="#66625A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="590" y="696" class="b">CamDigiKey</text>
+<text x="590" y="716" class="s">Student sign-in</text>
+</g>
+<g class="node node-plan">
+<rect x="718" y="668" width="140" height="112" rx="8" fill="#FFF8EC" stroke="#66625A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="738" y="696" class="b">CamDX servers</text>
+<text x="738" y="716" class="s">Membership, PKI</text>
+<text x="738" y="736" class="s">instead of HMAC</text>
+</g>
+<g class="node node-plan">
+<rect x="866" y="668" width="140" height="112" rx="8" fill="#FFF8EC" stroke="#66625A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="886" y="696" class="b">verify.gov.kh</text>
+<text x="886" y="716" class="s">QR check of</text>
+<text x="886" y="736" class="s">BacII certificate</text>
+</g>
+<g class="node node-plan">
+<rect x="1014" y="668" width="140" height="112" rx="8" fill="#FFF8EC" stroke="#66625A" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="1034" y="696" class="b">SMS, Telegram</text>
+<text x="1034" y="716" class="s">Status updates</text>
+</g>
+</svg>

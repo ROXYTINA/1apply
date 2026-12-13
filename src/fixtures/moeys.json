@@ -1,0 +1,275 @@
+{
+  "_note": "FICTIONAL DEMO DATA (participant-created). Not real people. Not real records.",
+  "records": [
+    {
+      "candidate_no": "DEMO260001",
+      "id_card_no": "900000001",
+      "candidate_name_kh": "សុខ ដារា",
+      "candidate_name_en": "SOK DARA",
+      "dob": "14/03/2008",
+      "exam_session": "2026",
+      "result": "B",
+      "scores": {
+        "khmer_literature": "B",
+        "mathematics": "C",
+        "physics": "A",
+        "chemistry": "B",
+        "biology": "C",
+        "history": "A",
+        "english": "B"
+      }
+    },
+    {
+      "candidate_no": "DEMO260002",
+      "id_card_no": "900000002",
+      "candidate_name_kh": "ចាន់ ស្រីនាង",
+      "candidate_name_en": "CHAN SREYNEANG",
+      "dob": "02/07/2008",
+      "exam_session": "2026",
+      "result": "A",
+      "scores": {
+        "khmer_literature": "A",
+        "mathematics": "B",
+        "physics": "A",
+        "chemistry": "A",
+        "biology": "B",
+        "history": "A",
+        "english": "A"
+      }
+    },
+    {
+      "candidate_no": "DEMO260003",
+      "id_card_no": "900000003",
+      "candidate_name_kh": "ហេង វិសាល",
+      "candidate_name_en": "HENG VISAL",
+      "dob": "21/11/2007",
+      "exam_session": "2026",
+      "result": "C",
+      "scores": {
+        "khmer_literature": "C",
+        "mathematics": "D",
+        "physics": "B",
+        "chemistry": "C",
+        "biology": "D",
+        "history": "B",
+        "english": "C"
+      }
+    },
+    {
+      "candidate_no": "DEMO260004",
+      "id_card_no": "900000004",
+      "candidate_name_kh": "លី ម៉ារីណា",
+      "candidate_name_en": "LY MARINA",
+      "dob": "09/01/2008",
+      "exam_session": "2026",
+      "result": "F",
+      "scores": {
+        "khmer_literature": "F",
+        "mathematics": "F",
+        "physics": "E",
+        "chemistry": "F",
+        "biology": "F",
+        "history": "E",
+        "english": "F"
+      }
+    },
+    {
+      "candidate_no": "DEMO260005",
+      "id_card_no": "900000005",
+      "candidate_name_kh": "គឹម សុភា",
+      "candidate_name_en": "KIM SOPHEA",
+      "dob": "30/05/2008",
+      "exam_session": "2026",
+      "result": "D",
+      "scores": {
+        "khmer_literature": "D",
+        "mathematics": "E",
+        "physics": "C",
+        "chemistry": "D",
+        "biology": "E",
+        "history": "C",
+        "english": "D"
+      }
+    },
+    {
+      "candidate_no": "DEMO260006",
+      "id_card_no": "900000006",
+      "candidate_name_kh": "ពៅ រតនា",
+      "candidate_name_en": "POV RATTANA",
+      "dob": "17/09/2008",
+      "exam_session": "2026",
+      "result": "B",
+      "scores": {
+        "khmer_literature": "B",
+        "mathematics": "C",
+        "physics": "A",
+        "chemistry": "B",
+        "biology": "C",
+        "history": "A",
+        "english": "B"
+      }
+    },
+    {
+      "candidate_no": "DEMO260007",
+      "id_card_no": "900000007",
+      "candidate_name_kh": "សេង ពិសី",
+      "candidate_name_en": "SENG PISEY",
+      "dob": "11/02/2008",
+      "exam_session": "2026",
+      "result": "C",
+      "scores": {
+        "khmer_literature": "C",
+        "mathematics": "D",
+        "physics": "B",
+        "chemistry": "C",
+        "biology": "D",
+        "history": "B",
+        "english": "C"
+      }
+    },
+    {
+      "candidate_no": "DEMO260008",
+      "id_card_no": "900000008",
+      "candidate_name_kh": "ម៉ៅ សុវណ្ណ",
+      "candidate_name_en": "MAO SOVANN",
+      "dob": "25/12/2007",
+      "exam_session": "2026",
+      "result": "E",
+      "scores": {
+        "khmer_literature": "E",
+        "mathematics": "E",
+        "physics": "D",
+        "chemistry": "E",
+        "biology": "E",
+        "history": "D",
+        "english": "E"
+      }
+    },
+    {
+      "candidate_no": "DEMO260009",
+      "id_card_no": "900000009",
+      "candidate_name_kh": "ទេព បូរ៉ា",
+      "candidate_name_en": "TEP BORA",
+      "dob": "04/04/2008",
+      "exam_session": "2026",
+      "result": "A",
+      "scores": {
+        "khmer_literature": "A",
+        "mathematics": "B",
+        "physics": "A",
+        "chemistry": "A",
+        "biology": "B",
+        "history": "A",
+        "english": "A"
+      }
+    },
+    {
+      "candidate_no": "DEMO260010",
+      "id_card_no": "900000010",
+      "candidate_name_kh": "នួន ចន្ថា",
+      "candidate_name_en": "NUON CHANTHA",
+      "dob": "19/06/2008",
+      "exam_session": "2026",
+      "result": "B",
+      "scores": {
+        "khmer_literature": "B",
+        "mathematics": "C",
+        "physics": "A",
+        "chemistry": "B",
+        "biology": "C",
+        "history": "A",
+        "english": "B"
+      }
+    },
+    {
+      "candidate_no": "DEMO260011",
+      "id_card_no": "900000011",
+      "candidate_name_kh": "អ៊ុំ សំណាង",
+      "candidate_name_en": "UM SAMNANG",
+      "dob": "08/08/2008",
+      "exam_session": "2026",
+      "result": "C",
+      "scores": {
+        "khmer_literature": "C",
+        "mathematics": "D",
+        "physics": "B",
+        "chemistry": "C",
+        "biology": "D",
+        "history": "B",
+        "english": "C"
+      }
+    },
+    {
+      "candidate_no": "DEMO260012",
+      "id_card_no": "900000012",
+      "candidate_name_kh": "យឹម ស្រីពៅ",
+      "candidate_name_en": "YIM SREYPOV",
+      "dob": "03/10/2008",
+      "exam_session": "2026",
+      "result": "B",
+      "scores": {
+        "khmer_literature": "B",
+        "mathematics": "C",
+        "physics": "A",
+        "chemistry": "B",
+        "biology": "C",
+        "history": "A",
+        "english": "B"
+      }
+    },
+    {
+      "candidate_no": "DEMO260013",
+      "id_card_no": "900000013",
+      "candidate_name_kh": "ឈឿន វណ្ណា",
+      "candidate_name_en": "CHHOEUN VANNA",
+      "dob": "27/03/2008",
+      "exam_session": "2026",
+      "result": "D",
+      "scores": {
+        "khmer_literature": "D",
+        "mathematics": "E",
+        "physics": "C",
+        "chemistry": "D",
+        "biology": "E",
+        "history": "C",
+        "english": "D"
+      }
+    },
+    {
+      "candidate_no": "DEMO260014",
+      "id_card_no": "900000014",
+      "candidate_name_kh": "ខៀវ សុជាតា",
+      "candidate_name_en": "KHIEV SOCHEATA",
+      "dob": "01/12/2008",
+      "exam_session": "2026",
+      "result": "A",
+      "scores": {
+        "khmer_literature": "A",
+        "mathematics": "B",
+        "physics": "A",
+        "chemistry": "A",
+        "biology": "B",
+        "history": "A",
+        "english": "A"
+      }
+    },
+    {
+      "candidate_no": "DEMO260015",
+      "id_card_no": "900000015",
+      "candidate_name_kh": "ប៊ុន រក្សា",
+      "candidate_name_en": "BUN REAKSA",
+      "dob": "15/10/2007",
+      "exam_session": "2026",
+      "result": "C",
+      "scores": {
+        "khmer_literature": "C",
+        "mathematics": "D",
+        "physics": "B",
+        "chemistry": "C",
+        "biology": "D",
+        "history": "B",
+        "english": "C"
+      }
+    }
+  ]
+}

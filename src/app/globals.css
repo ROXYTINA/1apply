@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+/* Keep these values in sync with src/ui/tokens.ts (checked by src/ui/tokens.test.ts). */
+@theme {
+  --color-navy: #000000;
+  --color-navy-soft: #EFE6D6;
+  --color-action: #1F6FEB;
+  --color-action-strong: #185ABC;
+  --color-action-soft: #E3EEFD;
+  --color-verified: #137A4B;
+  --color-verified-soft: #DDF2E4;
+  --color-warning: #8A5300;
+  --color-warning-soft: #FFEBB8;
+  --color-error: #B42318;
+  --color-error-soft: #FBE1DC;
+  --color-simulated: #5B3BB5;
+  --color-simulated-soft: #ECE4FF;
+  --color-ink: #000000;
+  --color-muted: #4A463F;
+  --color-subtle: #66625A;
+  --color-border: #000000;
+  --color-hairline: #000000;
+  --color-surface: #FFF9F4;
+  --color-surface-alt: #FBE6D6;
+  --color-canvas: #FDEFE4;
+  --color-accent: #FFD60A;
+  --color-lime: #DDF26B;
+  --color-sky: #6CCFE3;
+
+  /* Lexend first: it has no Khmer glyphs, so Khmer text falls through to Noto Sans Khmer. */
+  --font-sans: var(--font-latin-face), var(--font-khmer-face), system-ui, sans-serif;
+
+  --text-caption: 14px;
+  --text-caption--line-height: 20px;
+  --text-body: 16px;
+  --text-body--line-height: 28px;
+  --text-lead: 18px;
+  --text-lead--line-height: 30px;
+  --text-h3: 20px;
+  --text-h3--line-height: 32px;
+  --text-h2: 24px;
+  --text-h2--line-height: 36px;
+  --text-h1: 32px;
+  --text-h1--line-height: 44px;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+
+  --shadow-brut: 4px 4px 0 0 #000000;
+  --shadow-brut-sm: 2px 2px 0 0 #000000;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  /* Peach-cream canvas; panels are lighter, with black outlines and hard shadows. */
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 28px;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* A cream panel with a black outline and a hard shadow. */
+@utility panel {
+  background-color: var(--color-surface);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-brut);
+}
+
+/* Language switch: <html data-lang> says which language to show; the other language's spans are hidden.
+   Every bilingual span carries lang="km" or lang="en". */
+html[data-lang="km"] body [lang="en"]:not(button),
+html[data-lang="en"] body [lang="km"]:not(button) {
+  display: none;
+}
+
+/* English is normally the small, muted second line under Khmer. When it is the only language,
+   it takes on the style of the element it sits in (headline, button, label), like Khmer does. */
+html[data-lang="en"] body [lang="en"]:not(button) {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  color: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+  margin-left: 0;
+}
+
+/* One typeface throughout: identifiers stay in the sans, with aligned figures. */
+code {
+  font-family: inherit;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Official codes and numbers: aligned figures so codes read as a column. */
+.tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-action);
+  outline-offset: 2px;
+}
+
+/* Motion. A screen arrives once, top to bottom. "backwards" leaves transforms free for hover afterwards. */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(14px); }
+}
+.stagger > * { animation: rise 0.45s cubic-bezier(0.2, 0.7, 0.3, 1) backwards; }
+.stagger > :nth-child(2) { animation-delay: 0.08s; }
+.stagger > :nth-child(3) { animation-delay: 0.16s; }
+.stagger > :nth-child(4) { animation-delay: 0.24s; }
+.stagger > :nth-child(n + 5) { animation-delay: 0.32s; }
+
+/* The sign-in code is waiting to be scanned. */
+@keyframes scan {
+  0%, 100% { top: 4%; }
+  50% { top: calc(96% - 4px); }
+}
+.scan-line { animation: scan 2.6s ease-in-out infinite; }
+
+/* The logo writes its numeral, holds, then starts again. */
+@keyframes logo-draw {
+  0% { stroke-dashoffset: 1; }
+  65%, 100% { stroke-dashoffset: 0; }
+}
+@keyframes logo-dot {
+  0%, 55% { transform: scale(0); }
+  75% { transform: scale(1.25); }
+  85%, 100% { transform: scale(1); }
+}
+.logo-draw { stroke-dasharray: 1; animation: logo-draw 1.5s ease-in-out infinite; }
+.logo-dot { transform-box: fill-box; transform-origin: center; animation: logo-dot 1.5s ease-out infinite; }
+
+/* Home illustration: the records drift, the dotted lines carry data to the phone, the tick confirms. */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-9px); }
+}
+@keyframes flow {
+  to { stroke-dashoffset: -24; }
+}
+@keyframes pop {
+  0%, 70%, 100% { transform: scale(1); }
+  82% { transform: scale(1.2); }
+}
+.art-float { animation: float 4s ease-in-out infinite; }
+.art-late { animation-delay: -1.4s; }
+.art-later { animation-delay: -2.7s; }
+.art-flow { animation: flow 1.2s linear infinite; }
+.art-pop { transform-box: fill-box; transform-origin: center; animation: pop 3s ease-in-out infinite; }
+
+@keyframes shimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--color-surface-alt) 35%, var(--color-surface) 50%, var(--color-surface-alt) 65%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-draw, .logo-dot, .skeleton, .art-float, .art-flow, .art-pop { animation: none !important; }
+  .scan-line { display: none; }
+  *,
+  *::before,
+  *::after {
+    animation-delay: 0s !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

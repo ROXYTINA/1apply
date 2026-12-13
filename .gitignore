@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Next.js
+.next/
+.next-previous/
+out/
+build/
+
+# Production
+build/
+
+# Misc
+.DS_Store
+*.pem
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local env files
+.env*.local
+.http
+http-client.private.env.json
+
+# Other env files (.env.example stays tracked)
+.env
+.env.test
+
+# Vercel
+.vercel
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Project specific
+.claude/
+CLAUDE.md
+AGENTS.md
+tsconfig.tsbuildinfo
+
+
+# Generated from the organizers sandbox with your token (rebuild with npm run organizer:accounts)
+data/organizer/
+camdx-dataset-v1.0-csv/
+
+# Local only, never published
+docs/
+data/

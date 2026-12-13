@@ -1,0 +1,95 @@
+{
+  "_note": "FICTIONAL DEMO DATA (participant-created). Not real people. Not real records.",
+  "records": [
+    {
+      "member_id_no": "900000001",
+      "poor_level": 0,
+      "card_expiry": null,
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000002",
+      "poor_level": 1,
+      "card_expiry": "30-06-2027",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000003",
+      "poor_level": 2,
+      "card_expiry": "31-12-2027",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000004",
+      "poor_level": 1,
+      "card_expiry": "31-03-2027",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000005",
+      "poor_level": 0,
+      "card_expiry": null,
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000006",
+      "poor_level": 2,
+      "card_expiry": "31-01-2028",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000007",
+      "poor_level": 1,
+      "card_expiry": "30-09-2027",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000008",
+      "poor_level": 0,
+      "card_expiry": null,
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000009",
+      "poor_level": 0,
+      "card_expiry": null,
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000010",
+      "poor_level": 1,
+      "card_expiry": "30-06-2025",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000011",
+      "poor_level": 2,
+      "card_expiry": "31-10-2027",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000012",
+      "poor_level": 0,
+      "card_expiry": null,
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000013",
+      "poor_level": 1,
+      "card_expiry": "31-08-2027",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000014",
+      "poor_level": 2,
+      "card_expiry": "31-03-2028",
+      "village_id": null
+    },
+    {
+      "member_id_no": "900000015",
+      "poor_level": 0,
+      "card_expiry": null,
+      "village_id": null
+    }
+  ]
+}

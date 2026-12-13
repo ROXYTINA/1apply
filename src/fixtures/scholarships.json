@@ -1,0 +1,78 @@
+{
+  "_note": "Participant-created fictional scholarships for the One Apply demo. The funder and every scholarship are invented. Province codes follow the official MoP numbering and must be re-checked against data/communes_2023.csv once it is added.",
+  "scholarships": [
+    {
+      "id": "DEMO-RURAL-FUTURES-2027",
+      "name": { "km": "អាហារូបករណ៍អនាគតជនបទ", "en": "Rural Futures Scholarship" },
+      "funder": { "km": "មូលនិធិអាហារូបករណ៍សាកល្បង", "en": "Demo Scholarship Fund" },
+      "summary": {
+        "km": "សម្រាប់សិស្សមកពីខេត្តដាច់ស្រយាល និងគ្រួសារមានប័ណ្ណសមធម៌",
+        "en": "For students from remote provinces and IDPoor households"
+      },
+      "client": "CAMDX-DEMO/GOV/SCHOLARSHIP-FUND/apply",
+      "purpose": { "km": "ដាក់ពាក្យសុំអាហារូបករណ៍ឆ្នាំ ២០២៧", "en": "Scholarship application 2027" },
+      "minGrade": "C",
+      "weights": { "grade": 40, "idpoor": 35, "area": 25 },
+      "priorityProvinces": [
+        { "code": "16", "name": { "km": "រតនគិរី", "en": "Ratanak Kiri" } },
+        { "code": "11", "name": { "km": "មណ្ឌលគិរី", "en": "Mondul Kiri" } },
+        { "code": "13", "name": { "km": "ព្រះវិហារ", "en": "Preah Vihear" } },
+        { "code": "19", "name": { "km": "ស្ទឹងត្រែង", "en": "Stung Treng" } }
+      ]
+    },
+    {
+      "id": "DEMO-STEM-EXCELLENCE-2027",
+      "name": { "km": "អាហារូបករណ៍ឧត្តមភាព STEM", "en": "STEM Excellence Scholarship" },
+      "funder": { "km": "មូលនិធិអាហារូបករណ៍សាកល្បង", "en": "Demo Scholarship Fund" },
+      "summary": {
+        "km": "សម្រាប់សិស្សពូកែផ្នែកវិទ្យាសាស្ត្រ និងគណិតវិទ្យា",
+        "en": "For students strong in science and mathematics"
+      },
+      "client": "CAMDX-DEMO/GOV/SCHOLARSHIP-FUND/apply",
+      "purpose": { "km": "ដាក់ពាក្យសុំអាហារូបករណ៍ឆ្នាំ ២០២៧", "en": "Scholarship application 2027" },
+      "minGrade": "B",
+      "weights": { "grade": 80, "idpoor": 20, "area": 0 },
+      "priorityProvinces": []
+    },
+    {
+      "id": "DEMO-TEACHER-TRAINING-2027",
+      "name": { "km": "ជំនួយបណ្តុះបណ្តាលគ្រូបង្រៀន", "en": "Teacher Training Grant" },
+      "funder": { "km": "មូលនិធិអាហារូបករណ៍សាកល្បង", "en": "Demo Scholarship Fund" },
+      "summary": {
+        "km": "សម្រាប់អ្នកចង់ក្លាយជាគ្រូនៅតំបន់ជនបទ",
+        "en": "For future teachers in rural areas"
+      },
+      "client": "CAMDX-DEMO/GOV/SCHOLARSHIP-FUND/apply",
+      "purpose": { "km": "ដាក់ពាក្យសុំជំនួយបណ្តុះបណ្តាលគ្រូឆ្នាំ ២០២៧", "en": "Teacher training grant application 2027" },
+      "minGrade": "D",
+      "weights": { "grade": 30, "idpoor": 40, "area": 30 },
+      "priorityProvinces": [
+        { "code": "10", "name": { "km": "ក្រចេះ", "en": "Kratie" } },
+        { "code": "22", "name": { "km": "ឧត្ដរមានជ័យ", "en": "Oddar Meanchey" } },
+        { "code": "09", "name": { "km": "កោះកុង", "en": "Koh Kong" } }
+      ]
+    }
+  ],
+  "external": [
+    {
+      "id": "DEMO-EXT-OVERSEAS-2027",
+      "name": { "km": "អាហារូបករណ៍សិក្សានៅបរទេស", "en": "Overseas Study Award" },
+      "funder": { "km": "មូលនិធិអន្តរជាតិសាកល្បង", "en": "Demo International Foundation" },
+      "summary": {
+        "km": "សម្រាប់និស្សិតដែលចង់បន្តការសិក្សានៅបរទេស",
+        "en": "For students who want to continue their studies abroad"
+      },
+      "place": { "km": "បរទេស", "en": "Overseas" }
+    },
+    {
+      "id": "DEMO-EXT-REGIONAL-2027",
+      "name": { "km": "ជំនួយសិក្សាតំបន់អាស៊ាន", "en": "Regional Study Grant" },
+      "funder": { "km": "សមាគមឯកជនសាកល្បង", "en": "Demo Private Association" },
+      "summary": {
+        "km": "សម្រាប់ការសិក្សានៅសាកលវិទ្យាល័យក្នុងតំបន់",
+        "en": "For study at a university in the region"
+      },
+      "place": { "km": "អាស៊ាន", "en": "ASEAN region" }
+    }
+  ]
+}
